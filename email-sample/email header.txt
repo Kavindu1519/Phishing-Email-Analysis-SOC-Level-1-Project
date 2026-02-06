@@ -1,0 +1,28 @@
+Return-Path: [support@secure-bank-alerts.example](mailto:support@secure-bank-alerts.example)
+Received: from mail.secure-bank-alerts.example (mail.secure-bank-alerts.example [192.0.2.45])
+by mx.google.com with ESMTP id x23si1234567qke.123.2026.02.05.12.34.56
+for [victim@gmail.com](mailto:victim@gmail.com); Wed, 05 Feb 2026 12:34:56 +0530 (IST)
+
+Received: from unknown-host (unknown [203.0.113.89])
+by mail.secure-bank-alerts.example with SMTP id 89ABC123
+Wed, 05 Feb 2026 12:34:50 +0530
+
+Message-ID: [20260205123450.89ABC123@secure-bank-alerts.example](mailto:20260205123450.89ABC123@secure-bank-alerts.example)
+Date: Wed, 05 Feb 2026 12:34:50 +0530
+From: Secure Bank Security [support@secure-bank-alerts.example](mailto:support@secure-bank-alerts.example)
+To: [victim@gmail.com](mailto:victim@gmail.com)
+Subject: Immediate Action Required: Account Verification
+MIME-Version: 1.0
+Content-Type: text/html; charset="UTF-8"
+
+SPF: FAIL (google.com: domain of [support@secure-bank-alerts.example](mailto:support@secure-bank-alerts.example) does not designate 192.0.2.45 as permitted sender)
+DKIM: NONE
+DMARC: FAIL (p=reject)
+Authentication-Results: mx.google.com;
+spf=fail (google.com: domain of [support@secure-bank-alerts.example](mailto:support@secure-bank-alerts.example) does not designate 192.0.2.45 as permitted sender);
+dkim=none;
+dmarc=fail (p=reject sp=none dis=none)
+
+X-Mailer: PHP/7.4
+X-Priority: 1
+X-MSMail-Priority: High

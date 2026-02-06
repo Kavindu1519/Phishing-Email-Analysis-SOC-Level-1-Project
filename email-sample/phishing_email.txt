@@ -1,0 +1,25 @@
+Dear Customer,
+
+We detected unusual sign-in activity on your account from an unknown device.
+To prevent temporary suspension, you must verify your account immediately.
+
+**What you need to do:**
+
+1. Confirm your identity
+2. Secure your account
+3. Restore full access
+
+Please complete verification within **24 hours** to avoid service interruption.
+
+👉 Verify now:
+[http://secure-bank-alerts[.]example/verify](http://secure-bank-alerts[.]example/verify)
+
+If you do not complete this process, your account may be permanently restricted.
+
+Thank you for your prompt cooperation.
+
+Security Operations Team
+Secure Bank
+support@secure-bank-alerts[.]example
+
+*This is an automated message. Do not reply.*
